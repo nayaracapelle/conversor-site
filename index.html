@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Conversor de Dólar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Conversor de Dólar para Real</h1>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="privacidade.html">Privacidade</a>
+    <a href="termos.html">Termos</a>
+    <a href="contato.html">Contato</a>
+</nav>
+
+<div class="container">
+
+    <div class="ad-space">
+        Espaço para anúncio (AdSense)
+    </div>
+
+    <p id="cotacao">Carregando cotação...</p>
+
+    <h2>USD → BRL</h2>
+    <input type="number" id="usd" placeholder="Valor em dólar">
+    <button onclick="usdParaBrl()">Converter</button>
+    <p id="resultadoUsd"></p>
+
+    <h2>BRL → USD</h2>
+    <input type="number" id="brl" placeholder="Valor em real">
+    <button onclick="brlParaUsd()">Converter</button>
+    <p id="resultadoBrl"></p>
+
+    <h2>Sobre o Dólar</h2>
+    <p>
+        O dólar é uma das moedas mais importantes do mundo.
+        Ele influencia importações, exportações, viagens e investimentos.
+        A cotação varia conforme economia, juros e política internacional.
+    </p>
+
+</div>
+
+<footer>
+    © 2026 Conversor de Moeda
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
